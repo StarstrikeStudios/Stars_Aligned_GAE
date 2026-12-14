@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<elements source="Harmony Premium (HarmonyPremium.exe) version 24.0.1 build 23019 2024-07-20 09:57:32" version="2401" build="23019">
+<elements  source="Harmony Premium (HarmonyPremium.exe) version 27.0.0 build 25340 2026-06-18 11:38:26" version="2700" build="25340" date="Mon Sep 14 00:54:56 2026" timeMsec="1789361696406" username="Crist" realUsername="Crist">
  <element id="1" elementName="Rough" elementFolder="Rough" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements"/>
  <element id="4" elementName="AspinTurn" elementFolder="AspinTurn" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements"/>
  <element id="5" elementName="AspinDos" elementFolder="AspinDos" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements"/>
@@ -11,4 +11,5 @@
  <element id="21" elementName="colorref" elementFolder="colorref" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements"/>
  <element id="22" elementName="color" elementFolder="color.22" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements"/>
  <element id="23" elementName="PatternCU" elementFolder="PatternCU" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements"/>
+ <element id="25" elementName="pattern" elementFolder="pattern.25" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements"/>
 </elements>
