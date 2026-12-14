@@ -1,2 +1,2 @@
 <!DOCTYPE Scene>
-<Scene Name="AspinIdle" EnableVersionDrawing="0"/>
+<Scene EnableVersionDrawing="0" Name="AspinIdle"/>
